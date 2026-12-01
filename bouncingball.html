@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: peachpuff ;
+            border: 2px solid peru;
+            animation-name: animation1;
+            animation-duration: 10s;
+            position: relative;
+            animation-timing-function: linear;
+            animation-fill-mode: forwards;
+            border-radius: 50%;
+           
+        }
+        @keyframes animation1{
+           0%{
+            background-color: aliceblue;
+            left: 0px;
+            top: 0px;
+
+           }
+           25%{
+            background-color: aquamarine;
+            left: 300px;
+            top: 0px;
+           }
+           50% {
+            background-color: blueviolet;
+            top:300px;
+            left:300px;
+           }
+           75%{
+            background-color: azure;
+            top: 300px;
+            left: 0px;
+
+           }
+           100%{
+            background-color: blue;
+            left:0px;
+            top: 0px;
+           }
+        }
+    </style>
+</head>
+<body>
+
+    <div> </div>
+</body>
+</html>
